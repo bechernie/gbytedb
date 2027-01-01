@@ -1,3 +1,3 @@
-module github.com/gbytedb
+module github.com/bechernie/gbytedb
 
 go 1.27.5
